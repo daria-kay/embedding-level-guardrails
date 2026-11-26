@@ -1,4 +1,6 @@
 __pycache__/
+rq1_visual_clusterisation_outputs/
+*.egg-info/
 *.pyc
 .venv/
 venv/
